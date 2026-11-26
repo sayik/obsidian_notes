@@ -7,9 +7,9 @@ Todo - [[Clavis/ToDo|ToDo]]
 - We will need to write tests for the WS chat 
 - Auth tests coming next. 
 	####  **Todays goal**
-	1. Temporarily remove user verification for collecting WebSocket token
-	2. Make creation of token work
-	3. Make sending of token work
+	1. Temporarily remove user verification for collecting WebSocket token - ✔️
+	2. Make creation of token work - ✔️
+	3. Make sending of token work - ✔️
 	4. Make script at frontend that receives token 
 	5. Make the token be sent with WS chat initiation
 	6. Make consumption of the token work
