@@ -1,0 +1,3 @@
+- Two compose file one for dev and one for prod
+- `docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build`
+- docker-compose.dev.yml only has fastapi running command

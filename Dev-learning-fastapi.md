@@ -64,3 +64,9 @@ CMD ["fastapi", "run", "app/main.py", "--host", "0.0.0.0", "--port", "8000"]
 ```
 
 **Conclusion:** FastAPI defines the application, while Uvicorn serves it. Using Uvicorn directly provides explicit server configuration and a straightforward production startup command. It does not eliminate the need for FastAPI CLI features during development, nor does it provide a significant inherent performance advantage over `fastapi run`.
+
+
+## How dependencies work in FastAPI
+- **FastAPI only injects dependencies into functions that it manages**, such as route handlers and functions called through `Depends()`.
+- Depends() only resolves when fastapi calls it in router functions.
+

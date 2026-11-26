@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clavis/ToDo.md",
+                "file": "Dev-learning-fastapi.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ToDo"
+              "title": "Dev-learning-fastapi"
             }
           }
         ],
@@ -248,15 +248,15 @@
   },
   "active": "7fb9b39aac980140",
   "lastOpenFiles": [
+    "Clavis/Changes list.md",
+    "Clavis/Directory OF notes.md",
     "Clavis/Current_situation.md",
+    "Clavis/ToDo.md",
     "Dev-learning-fastapi.md",
     "Clavis/Untitled.canvas",
-    "Clavis/ToDo.md",
     "AWS-Dev-ops/Materials.canvas",
     "AWS-Dev-ops/Yevgeniy Brikman - Terraform_ Up and Running_ Writing Infrastructure as Code-O'Reilly Media (2022) (1).pdf",
     "Developer journey.canvas",
-    "Clavis/Directory OF notes.md",
-    "Clavis/Untitled.md",
     "Clavis/Frontend.md",
     "Clavis dev notes backend.md",
     "Clavis/Clavis dev notes backend.md",
