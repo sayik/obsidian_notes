@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clavis/Current_situation.md",
+                "file": "Clavis/Medical coding.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Current_situation"
+              "title": "Medical coding"
             }
           }
         ],
@@ -248,10 +248,11 @@
   },
   "active": "7fb9b39aac980140",
   "lastOpenFiles": [
+    "Clavis/Current_situation.md",
+    "Clavis/Medical coding.md",
     "Dev-learning-fastapi.md",
     "Clavis/Changes list.md",
     "Clavis/Directory OF notes.md",
-    "Clavis/Current_situation.md",
     "Clavis/ToDo.md",
     "Clavis/Untitled.canvas",
     "AWS-Dev-ops/Materials.canvas",
