@@ -4,3 +4,4 @@
 3. Add indexes where it helps your most common queries. If you need to index larger tables and you're using Postgres, add them "concurrently".
 4. Don't drop columns that are in use. Remove code references first and _then_ remove it.
 
+The key words to search for here are "zero downtime migrations"
