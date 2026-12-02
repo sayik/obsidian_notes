@@ -1,0 +1,2 @@
+- DB rollbacks are rare and to avoid it I follow these steps
+- 

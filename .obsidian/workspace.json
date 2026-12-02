@@ -58,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clavis/Medical coding.md",
+                "file": "Notes from mentors/Brechin/On DB.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Medical coding"
+              "title": "On DB"
             }
           }
         ],
@@ -248,21 +248,31 @@
   },
   "active": "7fb9b39aac980140",
   "lastOpenFiles": [
-    "Clavis/Current_situation.md",
-    "Clavis/Medical coding.md",
+    "Notes from mentors/Untitled.md",
+    "Notes from mentors/Brechin/On DB.md",
+    "Notes from mentors/Dale",
+    "Notes from mentors/Brechin",
+    "Leadgen.md",
+    "Notes from mentors",
+    "Untitled.md",
+    "Python learning/stdlib-powertools-cheatsheet.pdf",
     "Dev-learning-fastapi.md",
+    "Compliance-cyber-sec/security_Resources.canvas",
+    "Clavis/Untitled.canvas",
+    "Github links.md",
+    "Python learning/Learning_materials.canvas",
+    "Python learning",
+    "Clavis/Medical coding.md",
+    "Clavis/Current_situation.md",
     "Clavis/Changes list.md",
     "Clavis/Directory OF notes.md",
     "Clavis/ToDo.md",
-    "Clavis/Untitled.canvas",
     "AWS-Dev-ops/Materials.canvas",
     "AWS-Dev-ops/Yevgeniy Brikman - Terraform_ Up and Running_ Writing Infrastructure as Code-O'Reilly Media (2022) (1).pdf",
     "Developer journey.canvas",
     "Clavis/Frontend.md",
     "Clavis dev notes backend.md",
     "Clavis/Clavis dev notes backend.md",
-    "Leadgen.md",
-    "Untitled.md",
     "AWS-Dev-ops/Glossary.pdf",
     "AWS-Dev-ops/TODO.md",
     "AWS-Dev-ops/AWS_Resources.canvas",
@@ -270,15 +280,10 @@
     "AWS-Dev-ops/Terraform where at.md",
     "Knowledge_canvas.canvas",
     "Ga5Hz6BXwAErkUx.png",
-    "Security-related/security_Resources.canvas",
     "Excalidraw/Drawing 2026-11-14 13.25.22.excalidraw.md",
     "Excalidraw",
-    "Security-related",
+    "Compliance-cyber-sec",
     "AWS-Dev-ops",
-    "Untitled 1.md",
-    "Clavis",
-    "cachingserver.canvas",
-    "Untitled 1.base",
-    "Untitled.base"
+    "cachingserver.canvas"
   ]
 }
